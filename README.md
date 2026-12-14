@@ -1,4 +1,4 @@
-# Illustrator Font Size Chart
+# Illustrator Type Chart Creator Script
 
 An Adobe Illustrator script that builds an A4 sheet showing one font at a ladder of sizes (default 4-72 pt), so you can judge real printed size instead of guessing on screen.
 
